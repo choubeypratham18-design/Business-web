@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Foodman</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-body">
+
+<div class="auth-container">
+  <h2>Create Account</h2>
+
+  <input type="text" id="name" placeholder="Full Name">
+  <input type="email" id="email" placeholder="Email Address">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="signup()">Sign Up</button>
+
+  <p class="or">OR</p>
+
+  <button class="google-btn" onclick="googleLogin()">Continue with Google</button>
+
+  <p class="switch">
+    Already have an account?
+    <a href="#" onclick="login()">Login</a>
+  </p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
